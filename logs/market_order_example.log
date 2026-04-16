@@ -1,0 +1,7 @@
+Example log output (MARKET order)
+
+2026-04-16 12:00:00,000 - INFO - CLI started
+2026-04-16 12:00:00,100 - INFO - Creating Binance client (USDT-M Futures testnet)
+2026-04-16 12:00:00,150 - INFO - Binance client created; FUTURES_URL=https://testnet.binancefuture.com/fapi
+2026-04-16 12:00:01,000 - INFO - API request futures_create_order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-04-16 12:00:01,250 - INFO - API response futures_create_order: {'orderId': 123456, 'status': 'FILLED', 'executedQty': '0.01', 'avgPrice': '65000.0'}
